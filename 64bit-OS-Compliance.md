@@ -1,0 +1,2 @@
+###Background/Purpose
+The original 4.0 release of disksim was only compliant for 32bit operating systems. Various patches and tweaks have been released on the web to push the 4.0 release into a 64bit environment, some of which were not complete or incompatible when combined with other similar patches. Thanks to a springboard patch from the [SST project](https://sst-simulator.org/browser/trunk/LICENSE) this release of disksim is natively 64bit. 
