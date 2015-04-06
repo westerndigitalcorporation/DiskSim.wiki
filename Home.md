@@ -8,5 +8,5 @@ Here we will give a brief overview of changes made to disksim from PDL's version
 | Command Tagging and Logging | Allows for tracking a command throughout the simulation for observation of command behavior | 
 | [HDD Format Upgrade](https://github.com/westerndigitalcorporation/DiskSim/wiki/64bit-LBA-Support) | 64bit LBA means support for larger than 1TB disks | 
 | Dual Seek Profile Feature | Support for read and write seek profiles | 
-| Write Cache Improvements | `Experimental` Some bug fixes and Cache State additions | 
+| [Write Cache Improvements](https://github.com/westerndigitalcorporation/DiskSim/wiki/Write-Cache-Enabled-Mode) | `Experimental` Some bug fixes and Cache State additions | 
 
