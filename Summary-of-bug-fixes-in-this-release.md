@@ -1,5 +1,4 @@
-##Bug Fixes
-
+###March 2015 release
  - Updated the routine to check for disk max lba
  - Misc. int to pointer conversions fixed
  - Issue for fast write level set to non-zero
